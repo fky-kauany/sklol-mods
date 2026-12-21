@@ -1208,7 +1208,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 14,
+			"downloads": 15,
 			"thumb": "mods/2024-summoner-spells/thumb.webp?v=32a718c8",
 			"file": {
 				"version": 1,
@@ -2463,7 +2463,7 @@
 			"patch": "16.23",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-20",
-			"downloads": 27,
+			"downloads": 28,
 			"thumb": "mods/black-and-white-rift/thumb.webp?v=1087e7e0",
 			"file": {
 				"version": 2,
@@ -4160,7 +4160,7 @@
 			"patch": "16.23",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-20",
-			"downloads": 72,
+			"downloads": 73,
 			"thumb": "mods/default-summoner-rift/thumb.webp?v=1f1d6bdb",
 			"file": {
 				"version": 2,
@@ -6649,7 +6649,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 1,
+			"downloads": 2,
 			"thumb": "mods/japanese-announcer/thumb.webp?v=b671ee63",
 			"file": {
 				"version": 1,
