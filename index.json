@@ -3210,7 +3210,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 38,
+			"downloads": 39,
 			"thumb": "mods/chinese-font/thumb.webp?v=45ce51d0",
 			"file": {
 				"version": 1,
@@ -4160,7 +4160,7 @@
 			"patch": "16.23",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-20",
-			"downloads": 84,
+			"downloads": 87,
 			"thumb": "mods/default-summoner-rift/thumb.webp?v=1f1d6bdb",
 			"file": {
 				"version": 2,
@@ -7015,7 +7015,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 0,
+			"downloads": 1,
 			"thumb": "mods/ko-coliseum-bgm-tft-set-15/thumb.webp?v=bec862ae",
 			"file": {
 				"version": 1,
@@ -12791,7 +12791,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 88,
+			"downloads": 89,
 			"thumb": "mods/uttumdotum-korean-font/thumb.webp?v=c4ff5ca4",
 			"file": {
 				"version": 1,
