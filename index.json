@@ -1616,7 +1616,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 10,
+			"downloads": 11,
 			"thumb": "mods/always-apex-rank-borders/thumb.webp?v=8a6231d0",
 			"file": {
 				"version": 1,
@@ -1752,7 +1752,7 @@
 			"patch": "16.23",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-20",
-			"downloads": 21,
+			"downloads": 22,
 			"thumb": "mods/anima-squad-rift-battle-for-final-city-recreated/thumb.webp?v=a4741658",
 			"file": {
 				"version": 3,
@@ -2517,7 +2517,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 9,
+			"downloads": 11,
 			"thumb": "mods/black-rose-nightfall/thumb.webp?v=3461f628",
 			"file": {
 				"version": 1,
@@ -3834,7 +3834,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 14,
+			"downloads": 15,
 			"thumb": "mods/dark-mode-hud/thumb.webp?v=d0b0046d",
 			"file": {
 				"version": 1,
@@ -4160,7 +4160,7 @@
 			"patch": "16.23",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-20",
-			"downloads": 90,
+			"downloads": 91,
 			"thumb": "mods/default-summoner-rift/thumb.webp?v=1f1d6bdb",
 			"file": {
 				"version": 2,
@@ -12791,7 +12791,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 89,
+			"downloads": 91,
 			"thumb": "mods/uttumdotum-korean-font/thumb.webp?v=c4ff5ca4",
 			"file": {
 				"version": 1,
