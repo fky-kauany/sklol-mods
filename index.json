@@ -1157,7 +1157,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 5,
+			"downloads": 6,
 			"thumb": "mods/200-years-aphelios-ult/thumb.webp?v=0080e139",
 			"file": {
 				"version": 1,
@@ -1809,7 +1809,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 2,
+			"downloads": 3,
 			"thumb": "mods/arcade-minions/thumb.webp?v=2c3dbee2",
 			"file": {
 				"version": 1,
@@ -2395,7 +2395,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 0,
+			"downloads": 1,
 			"thumb": "mods/bewitching-miss-fortune-custom-vo/thumb.webp?v=6dbe08b2",
 			"file": {
 				"version": 1,
@@ -2463,7 +2463,7 @@
 			"patch": "16.23",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-20",
-			"downloads": 32,
+			"downloads": 33,
 			"thumb": "mods/black-and-white-rift/thumb.webp?v=1087e7e0",
 			"file": {
 				"version": 2,
@@ -3851,7 +3851,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 8,
+			"downloads": 9,
 			"thumb": "mods/dark-mode-summoner-s-rift/thumb.webp?v=18325d93",
 			"file": {
 				"version": 1,
@@ -7500,7 +7500,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 6,
+			"downloads": 7,
 			"thumb": "mods/map-forcer/thumb.webp?v=4f46c394",
 			"file": {
 				"version": 1,
@@ -9135,7 +9135,7 @@
 			"patch": "16.23",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-20",
-			"downloads": 6,
+			"downloads": 7,
 			"thumb": "mods/old-summoners-rift-v2-beach/thumb.webp?v=1a280af1",
 			"file": {
 				"version": 4,
@@ -9204,7 +9204,7 @@
 			"patch": "16.22",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-11-05",
-			"downloads": 4,
+			"downloads": 5,
 			"thumb": "mods/old-summoners-rift-v2-night/thumb.webp?v=8aaa54ed",
 			"file": {
 				"version": 3,
