@@ -1,6 +1,6 @@
 {
 	"schema": 1,
-	"generatedAt": "2026-11-20T03:19:30.310Z",
+	"generatedAt": "2026-12-27T20:33:07.009Z",
 	"creators": {
 		"403": {
 			"name": "403",
@@ -902,6 +902,10 @@
 			"links": {
 				"site": "https://www.dafont.com/godofwar.font?text=FONT"
 			}
+		},
+		"sklol": {
+			"name": "SkLoL",
+			"links": {}
 		},
 		"sm0nks": {
 			"name": "sm0nks",
@@ -4156,17 +4160,17 @@
 			"id": "default-summoner-rift",
 			"name": "Default Summoner Rift",
 			"kind": "maps",
-			"creator": "thekillerey",
-			"patch": "16.23",
+			"creator": "sklol",
+			"patch": "16.24",
 			"publishedAt": "2026-10-15",
-			"updatedAt": "2026-11-20",
+			"updatedAt": "2026-12-27",
 			"downloads": 94,
 			"thumb": "mods/default-summoner-rift/thumb.webp?v=1f1d6bdb",
 			"file": {
-				"version": 2,
-				"asset": "default-summoner-rift-v2.modpkg",
-				"size": 28253168,
-				"sha256": "e822063b7fae0c8f557384667461a762d00445a5084d72b0efddbcafc8eeb843"
+				"version": 3,
+				"asset": "default-summoner-rift-v3.fantome",
+				"size": 27204112,
+				"sha256": "259019c5cf29a9410755b4398d796b0a750228eea37e6a70db1caa219dfafc30"
 			},
 			"maps": [
 				11
