@@ -2541,7 +2541,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 0,
+			"downloads": 1,
 			"thumb": "mods/black-white-mouse-clicks/thumb.webp?v=9f39d7c4",
 			"file": {
 				"version": 1,
@@ -3073,7 +3073,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 31,
+			"downloads": 33,
 			"thumb": "mods/challenger-recall/thumb.webp?v=e076d008",
 			"file": {
 				"version": 1,
@@ -3231,7 +3231,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 4,
+			"downloads": 5,
 			"thumb": "mods/cinnamorrol-hud-saniro/thumb.webp?v=7e20560a",
 			"file": {
 				"version": 1,
@@ -4164,7 +4164,7 @@
 			"patch": "16.24",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-12-27",
-			"downloads": 132,
+			"downloads": 133,
 			"thumb": "mods/default-summoner-rift/thumb.webp?v=1f1d6bdb",
 			"file": {
 				"version": 3,
@@ -8895,7 +8895,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 3,
+			"downloads": 4,
 			"thumb": "mods/old-hud-icons/thumb.webp?v=8b8ebf7c",
 			"file": {
 				"version": 1,
@@ -12795,7 +12795,7 @@
 			"patch": "16.20",
 			"publishedAt": "2026-10-15",
 			"updatedAt": "2026-10-15",
-			"downloads": 110,
+			"downloads": 111,
 			"thumb": "mods/uttumdotum-korean-font/thumb.webp?v=c4ff5ca4",
 			"file": {
 				"version": 1,
